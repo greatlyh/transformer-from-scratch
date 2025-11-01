@@ -1,0 +1,22 @@
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Data loading
+datasets>=3.0.0
+transformers>=4.40.0
+
+# Evaluation
+sacrebleu>=2.4.0
+
+# Visualization
+matplotlib>=3.7.0
+tqdm>=4.65.0
+
+# Utilities
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Optional: if you used the huggingface hub
+huggingface_hub>=0.23.0
